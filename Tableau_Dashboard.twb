@@ -1,0 +1,1111 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0410.0924                               -->
+<workbook original-version='18.1' source-build='2026.1.1 (20261.26.0410.0924)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Clean_Active_Trials' inline='true' name='federated.1yj97zk1rsoali15552zl0hmvmsk' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Clean_Active_Trials' name='textscan.094c5xj0846jf9110cefp1b8dp71'>
+            <connection class='textscan' directory='C:/Users/Dhruba/Documents/Google_Course/Case_Studies/Global_Healthcare' filename='Clean_Active_Trials.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.094c5xj0846jf9110cefp1b8dp71' name='Clean_Active_Trials.csv' table='[Clean_Active_Trials#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='therapy_area' ordinal='0' />
+            <column datatype='string' name='phase' ordinal='1' />
+            <column datatype='integer' name='total_active_trials' ordinal='2' />
+            <column datatype='integer' name='total_patients_enrolled' ordinal='3' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Clean_Active_Trials.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>therapy_area</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[therapy_area]</local-name>
+            <parent-name>[Clean_Active_Trials.csv]</parent-name>
+            <remote-alias>therapy_area</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Clean_Active_Trials.csv_ABF77D017AD74C34A16A472FA4327261]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>phase</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[phase]</local-name>
+            <parent-name>[Clean_Active_Trials.csv]</parent-name>
+            <remote-alias>phase</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Clean_Active_Trials.csv_ABF77D017AD74C34A16A472FA4327261]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_active_trials</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_active_trials]</local-name>
+            <parent-name>[Clean_Active_Trials.csv]</parent-name>
+            <remote-alias>total_active_trials</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Clean_Active_Trials.csv_ABF77D017AD74C34A16A472FA4327261]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_patients_enrolled</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_patients_enrolled]</local-name>
+            <parent-name>[Clean_Active_Trials.csv]</parent-name>
+            <remote-alias>total_patients_enrolled</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Clean_Active_Trials.csv_ABF77D017AD74C34A16A472FA4327261]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Clean_Active_Trials.csv' datatype='table' name='[__tableau_internal_object_id__].[Clean_Active_Trials.csv_ABF77D017AD74C34A16A472FA4327261]' role='measure' type='quantitative' />
+      <column caption='Phase' datatype='string' name='[phase]' role='dimension' type='nominal' />
+      <column caption='Therapy Area' datatype='string' name='[therapy_area]' role='dimension' type='nominal' />
+      <column caption='Total Active Trials' datatype='integer' name='[total_active_trials]' role='measure' type='quantitative' />
+      <column caption='Total Patients Enrolled' datatype='integer' name='[total_patients_enrolled]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Dhruba/AppData/Local/Temp/TableauTemp/#TableauTemp_1uuqal306ckvqh15wmyhx152sjhh.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='07/17/2026 09:04:07 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>therapy_area</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[therapy_area]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>therapy_area</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Clean_Active_Trials.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>9</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Clean_Active_Trials.csv_ABF77D017AD74C34A16A472FA4327261]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>phase</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[phase]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>phase</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Clean_Active_Trials.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Clean_Active_Trials.csv_ABF77D017AD74C34A16A472FA4327261]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_active_trials</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[total_active_trials]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_active_trials</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Clean_Active_Trials.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Clean_Active_Trials.csv_ABF77D017AD74C34A16A472FA4327261]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_patients_enrolled</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[total_patients_enrolled]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_patients_enrolled</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Clean_Active_Trials.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>17</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Clean_Active_Trials.csv_ABF77D017AD74C34A16A472FA4327261]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Clean_Active_Trials.csv' id='Clean_Active_Trials.csv_ABF77D017AD74C34A16A472FA4327261'>
+            <properties context=''>
+              <relation connection='textscan.094c5xj0846jf9110cefp1b8dp71' name='Clean_Active_Trials.csv' table='[Clean_Active_Trials#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='string' name='therapy_area' ordinal='0' />
+                  <column datatype='string' name='phase' ordinal='1' />
+                  <column datatype='integer' name='total_active_trials' ordinal='2' />
+                  <column datatype='integer' name='total_patients_enrolled' ordinal='3' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Clean_Disease_Burden.csv (Multiple Connections)' inline='true' name='federated.07w0zph0fw0r0i18fyg6c0bwl0ao' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Clean_Disease_Burden' name='textscan.1rnprvw1ldua9e164ndi300jbadh'>
+            <connection class='textscan' directory='C:/Users/Dhruba/Documents/Google_Course/Case_Studies/Global_Healthcare' filename='Clean_Disease_Burden.csv' password='' server='' />
+          </named-connection>
+          <named-connection caption='Clean_Active_Trials' name='textscan.1uetrvc168y5uc1dlv3ml16gxbdv'>
+            <connection class='textscan' directory='C:/Users/Dhruba/Documents/Google_Course/Case_Studies/Global_Healthcare' filename='Clean_Active_Trials.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1rnprvw1ldua9e164ndi300jbadh' name='Clean_Disease_Burden.csv' table='[Clean_Disease_Burden#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='region' ordinal='0' />
+            <column datatype='string' name='disease' ordinal='1' />
+            <column datatype='real' name='total_dalys_millions' ordinal='2' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Clean_Disease_Burden.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[region]</local-name>
+            <parent-name>[Clean_Disease_Burden.csv]</parent-name>
+            <remote-alias>region</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Clean_Disease_Burden.csv_23F9956247934B2EAEBAD1FD55E8C7E4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>disease</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[disease]</local-name>
+            <parent-name>[Clean_Disease_Burden.csv]</parent-name>
+            <remote-alias>disease</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Clean_Disease_Burden.csv_23F9956247934B2EAEBAD1FD55E8C7E4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_dalys_millions</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_dalys_millions]</local-name>
+            <parent-name>[Clean_Disease_Burden.csv]</parent-name>
+            <remote-alias>total_dalys_millions</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Clean_Disease_Burden.csv_23F9956247934B2EAEBAD1FD55E8C7E4]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Clean_Disease_Burden.csv' datatype='table' name='[__tableau_internal_object_id__].[Clean_Disease_Burden.csv_23F9956247934B2EAEBAD1FD55E8C7E4]' role='measure' type='quantitative' />
+      <column caption='Disease' datatype='string' name='[disease]' role='dimension' type='nominal' />
+      <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+      <column caption='Total Dalys Millions' datatype='real' name='[total_dalys_millions]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Dhruba/AppData/Local/Temp/TableauTemp/#TableauTemp_0drrcvg0yuq5ay11czgo714k8a8i.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='07/17/2026 09:04:50 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>region</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Clean_Disease_Burden.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>disease</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[disease]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>disease</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Clean_Disease_Burden.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_dalys_millions</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[total_dalys_millions]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_dalys_millions</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Clean_Disease_Burden.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>187</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Clean_Disease_Burden.csv' id='Clean_Disease_Burden.csv_23F9956247934B2EAEBAD1FD55E8C7E4'>
+            <properties context=''>
+              <relation connection='textscan.1rnprvw1ldua9e164ndi300jbadh' name='Clean_Disease_Burden.csv' table='[Clean_Disease_Burden#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='string' name='region' ordinal='0' />
+                  <column datatype='string' name='disease' ordinal='1' />
+                  <column datatype='real' name='total_dalys_millions' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <actions>
+    <action caption='Highlight 1 (generated)' name='[Action1_EEDF353CB51A407D960D3081CC2F09D7]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' />
+      <command command='tsc:brush'>
+        <param name='field-captions' value='Phase' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Active R&amp;D Pipeline by Therapy Area'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Clean_Active_Trials' name='federated.1yj97zk1rsoali15552zl0hmvmsk' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1yj97zk1rsoali15552zl0hmvmsk'>
+            <column-instance column='[phase]' derivation='None' name='[none:phase:nk]' pivot='key' type='nominal' />
+            <column-instance column='[therapy_area]' derivation='None' name='[none:therapy_area:nk]' pivot='key' type='nominal' />
+            <column caption='Phase' datatype='string' name='[phase]' role='dimension' type='nominal' />
+            <column-instance column='[total_active_trials]' derivation='Sum' name='[sum:total_active_trials:qk]' pivot='key' type='quantitative' />
+            <column caption='Therapy Area' datatype='string' name='[therapy_area]' role='dimension' type='nominal' />
+            <column caption='Total Active Trials' datatype='integer' name='[total_active_trials]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1yj97zk1rsoali15552zl0hmvmsk].[none:therapy_area:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1yj97zk1rsoali15552zl0hmvmsk].[sum:total_active_trials:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.1yj97zk1rsoali15552zl0hmvmsk].[none:therapy_area:nk]' value='72' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1yj97zk1rsoali15552zl0hmvmsk].[none:phase:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1yj97zk1rsoali15552zl0hmvmsk].[none:therapy_area:nk]</rows>
+        <cols>[federated.1yj97zk1rsoali15552zl0hmvmsk].[sum:total_active_trials:qk]</cols>
+      </table>
+      <simple-id uuid='{49190F19-FBD9-48F5-8D6D-392F2AB4332A}' />
+    </worksheet>
+    <worksheet name='Global Disease Burden (DALYs)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Clean_Disease_Burden.csv (Multiple Connections)' name='federated.07w0zph0fw0r0i18fyg6c0bwl0ao' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.07w0zph0fw0r0i18fyg6c0bwl0ao'>
+            <column caption='Disease' datatype='string' name='[disease]' role='dimension' type='nominal' />
+            <column-instance column='[disease]' derivation='None' name='[none:disease:nk]' pivot='key' type='nominal' />
+            <column-instance column='[region]' derivation='None' name='[none:region:nk]' pivot='key' type='nominal' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column-instance column='[total_dalys_millions]' derivation='Sum' name='[sum:total_dalys_millions:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Dalys Millions' datatype='real' name='[total_dalys_millions]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[none:disease:nk]'>
+            <groupfilter function='level-members' level='[none:disease:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[none:region:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[sum:total_dalys_millions:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[none:disease:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[none:region:nk]' value='65' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[sum:total_dalys_millions:qk]' palette='red_blue_diverging_10_0' reverse='true' type='interpolated' />
+          </style-rule>
+          <style-rule element='legend-title-text'>
+            <format attr='color' field='[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[sum:total_dalys_millions:qk]' value='Total Dalys Millions'>
+              <formatted-text>
+                <run>Total Dalys Millions</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[sum:total_dalys_millions:qk]' />
+              <lod column='[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[none:region:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[none:region:nk]</rows>
+        <cols>[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[sum:total_dalys_millions:qk]</cols>
+      </table>
+      <simple-id uuid='{25AF906E-BAC0-4E4F-821F-58822C44C5D1}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='Clean_Disease_Burden.csv (Multiple Connections)' name='federated.07w0zph0fw0r0i18fyg6c0bwl0ao' />
+      </datasources>
+      <datasource-dependencies datasource='federated.07w0zph0fw0r0i18fyg6c0bwl0ao'>
+        <column caption='Disease' datatype='string' name='[disease]' role='dimension' type='nominal' />
+        <column-instance column='[disease]' derivation='None' name='[none:disease:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='86876' id='16' param='vert' type-v2='layout-flow' w='99034' x='483' y='12195'>
+            <zone h='86876' id='14' param='vert' type-v2='layout-flow' w='99034' x='483' y='12195'>
+              <zone h='86876' id='8' param='horz' type-v2='layout-flow' w='99034' x='483' y='12195'>
+                <zone h='86876' id='6' type-v2='layout-basic' w='99034' x='483' y='12195'>
+                  <zone h='86876' id='5' name='Global Disease Burden (DALYs)' w='44116' x='483' y='12195'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='86876' id='11' name='Active R&amp;D Pipeline by Therapy Area' w='44055' x='55462' y='12195'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='25320' id='9' mode='dropdown' name='Global Disease Burden (DALYs)' param='[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[none:disease:nk]' type-v2='filter' w='10863' x='44599' y='12195'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='22996' id='10' name='Global Disease Burden (DALYs)' pane-specification-id='0' param='[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[sum:total_dalys_millions:qk]' type-v2='color' w='10863' x='44599' y='37515'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone fixed-size='113' h='38560' id='12' is-fixed='true' name='Active R&amp;D Pipeline by Therapy Area' pane-specification-id='0' param='[federated.1yj97zk1rsoali15552zl0hmvmsk].[none:phase:nk]' type-v2='color' w='10863' x='44599' y='60511'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='11266' id='17' param='horz' type-v2='layout-flow' w='99034' x='483' y='929'>
+            <zone forceUpdate='true' h='11266' id='18' type-v2='text' w='99034' x='483' y='929'>
+              <formatted-text>
+                <run bold='true' fontalignment='1' fontcolor='#555555' fontname='Bahnschrift Condensed' fontsize='24'>Global Health Demand vs. Pharmaceutical R&amp;D Pipeline</run>
+              </formatted-text>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='850' minheight='850' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='20' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98142' id='19' param='vert' type-v2='layout-flow' w='99034' x='483' y='929'>
+                <zone forceUpdate='true' h='11266' id='18' type-v2='text' w='99034' x='483' y='929'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#555555' fontname='Bahnschrift Condensed' fontsize='24'>Global Health Demand vs. Pharmaceutical R&amp;D Pipeline</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='25320' id='9' mode='dropdown' name='Global Disease Burden (DALYs)' param='[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[none:disease:nk]' type-v2='filter' w='10863' x='44599' y='12195'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='86876' id='5' is-fixed='true' name='Global Disease Burden (DALYs)' w='44116' x='483' y='12195'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='22996' id='10' name='Global Disease Burden (DALYs)' pane-specification-id='0' param='[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[sum:total_dalys_millions:qk]' type-v2='color' w='10863' x='44599' y='37515'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='86876' id='11' is-fixed='true' name='Active R&amp;D Pipeline by Therapy Area' w='44055' x='55462' y='12195'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='113' h='38560' id='12' name='Active R&amp;D Pipeline by Therapy Area' pane-specification-id='0' param='[federated.1yj97zk1rsoali15552zl0hmvmsk].[none:phase:nk]' type-v2='color' w='10863' x='44599' y='60511'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{8112109E-6496-425E-B0F8-398CB8964651}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='63'>
+    <window class='worksheet' name='Global Disease Burden (DALYs)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='dropdown' param='[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[none:disease:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[sum:total_dalys_millions:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[none:disease:nk]</field>
+            <field>[federated.07w0zph0fw0r0i18fyg6c0bwl0ao].[none:region:nk]</field>
+          </color-one-way>
+        </highlight>
+        <default-map-tool-selection tool='2' />
+      </viewpoint>
+      <simple-id uuid='{5E4A5B00-338F-4BBF-91CA-5B989FBF4D06}' />
+    </window>
+    <window class='worksheet' name='Active R&amp;D Pipeline by Therapy Area'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1yj97zk1rsoali15552zl0hmvmsk].[none:phase:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1yj97zk1rsoali15552zl0hmvmsk].[none:phase:nk]</field>
+            <field>[federated.1yj97zk1rsoali15552zl0hmvmsk].[none:therapy_area:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{302DEA3F-3F57-47DE-98A2-69B88E45731C}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Active R&amp;D Pipeline by Therapy Area'>
+          <highlight field='[federated.1yj97zk1rsoali15552zl0hmvmsk].[none:phase:nk]'>
+            <bucket-selection />
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Global Disease Burden (DALYs)' />
+      </viewpoints>
+      <active id='12' />
+      <simple-id uuid='{5D623BCF-6EE9-40C1-931D-E2EA29D78DD7}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Active R&amp;D Pipeline by Therapy Area' width='192'>
+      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
+      K04SQPjafwIcF6GStlkF9QAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+      QGpq/x9KqUgXq5/tIQAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Global Disease Burden (DALYs)' width='192'>
+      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
+      fQHai39+AAAAAElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>

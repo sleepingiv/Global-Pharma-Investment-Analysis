@@ -1,0 +1,18 @@
+"therapy_area","phase","total_active_trials","total_patients_enrolled"
+oncology,Phase 2,19,4346
+oncology,Phase 3,16,21476
+infectious,Phase 3,8,14237
+metabolic,Phase 2,8,2121
+immunology,Phase 3,8,7543
+immunology,Phase 2,7,1563
+metabolic,Phase 3,5,5536
+neurology,Phase 2,5,1170
+rare_disease,Phase 2,2,238
+rare_disease,Phase 3,2,1432
+infectious,Phase 2,2,1005
+cardiovascular,Phase 3,2,1869
+cardiovascular,Phase 2,2,602
+neurology,Phase 3,2,2909
+gastrointestinal,Phase 2,2,521
+respiratory,Phase 2,1,225
+gastrointestinal,Phase 3,1,513

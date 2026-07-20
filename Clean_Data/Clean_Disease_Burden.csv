@@ -1,0 +1,201 @@
+"region","disease","total_dalys_millions"
+Africa,Cardiovascular disease,98.5
+India,Cardiovascular disease,83.54
+China,Cardiovascular disease,79.51
+Africa,Neurological disorders,62.24
+India,Neurological disorders,60.97
+India,Cancer,57.35
+China,Neurological disorders,54.36
+China,Cancer,54.15
+Africa,Mental disorders,42.93
+Southeast Asia,Cardiovascular disease,42.39
+India,Mental disorders,40.45
+Africa,Cancer,38.51
+China,Mental disorders,37.29
+Africa,Stroke,35.17
+Middle East,Cardiovascular disease,32.41
+India,Stroke,32.2
+Southeast Asia,Neurological disorders,30.89
+Latin America,Cardiovascular disease,30.8
+Western Europe,Cancer,29.85
+China,Stroke,28.21
+Southeast Asia,Cancer,27.3
+Africa,Neonatal disorders,26.62
+India,Neonatal disorders,26.0
+Western Europe,Cardiovascular disease,25.72
+North America,Cancer,23.53
+Africa,Malaria,22.21
+China,Neonatal disorders,22.03
+North America,Cardiovascular disease,21.53
+Latin America,Neurological disorders,21.07
+Africa,Chronic respiratory,20.86
+India,Chronic respiratory,20.45
+Middle East,Neurological disorders,20.35
+Southeast Asia,Mental disorders,19.38
+Latin America,Cancer,18.75
+Middle East,Cancer,18.75
+Africa,Lower respiratory infections,18.7
+China,Chronic respiratory,18.05
+Western Europe,Neurological disorders,17.71
+India,Diabetes,17.14
+China,Diabetes,16.6
+Southeast Asia,Stroke,16.54
+Eastern Europe,Cardiovascular disease,16.28
+Africa,HIV/AIDS,16.13
+India,Lower respiratory infections,15.33
+North America,Neurological disorders,15.21
+China,Lower respiratory infections,14.88
+India,Road injuries,14.44
+Latin America,Mental disorders,13.97
+Africa,Road injuries,13.88
+Middle East,Mental disorders,13.31
+Southeast Asia,Neonatal disorders,13.02
+China,Road injuries,12.76
+Africa,Diabetes,12.43
+Western Europe,Mental disorders,12.25
+Eastern Europe,Neurological disorders,12.02
+Africa,Kidney disease,11.52
+Latin America,Stroke,11.36
+Middle East,Stroke,11.18
+Africa,Diarrheal diseases,10.62
+Western Europe,Stroke,10.32
+Africa,Liver disease,10.2
+Eastern Europe,Cancer,10.2
+Southeast Asia,Chronic respiratory,10.05
+India,Kidney disease,9.92
+North America,Mental disorders,9.84
+China,Kidney disease,9.84
+Middle East,Neonatal disorders,9.78
+India,Diarrheal diseases,9.75
+Western Europe,Diabetes,9.54
+Southeast Asia,Diabetes,9.38
+Latin America,Neonatal disorders,9.0
+India,Liver disease,8.85
+Africa,Self-harm,8.45
+Eastern Europe,Mental disorders,8.4
+China,Liver disease,8.36
+Southeast Asia,Lower respiratory infections,8.33
+China,Diarrheal diseases,8.28
+Africa,Tuberculosis,8.14
+Africa,Maternal disorders,8.04
+North America,Diabetes,8.01
+India,Malaria,7.98
+North America,Stroke,7.91
+China,Malaria,7.76
+Western Europe,Neonatal disorders,7.67
+India,Alzheimer's & dementias,7.51
+Southeast Asia,Road injuries,7.35
+Latin America,Chronic respiratory,7.16
+India,Tuberculosis,7.13
+Middle East,Chronic respiratory,7.1
+China,Alzheimer's & dementias,6.89
+Middle East,Diabetes,6.78
+Eastern Europe,Stroke,6.73
+India,Self-harm,6.66
+North America,Neonatal disorders,6.64
+China,Tuberculosis,6.5
+Western Europe,Chronic respiratory,6.27
+Latin America,Diabetes,6.27
+India,HIV/AIDS,6.16
+China,Self-harm,6.13
+Latin America,Lower respiratory infections,5.88
+Middle East,Lower respiratory infections,5.78
+China,HIV/AIDS,5.57
+Latin America,Road injuries,5.32
+Southeast Asia,Kidney disease,5.31
+Eastern Europe,Neonatal disorders,5.22
+North America,Chronic respiratory,5.14
+Africa,Alzheimer's & dementias,5.03
+Southeast Asia,Liver disease,4.98
+Middle East,Road injuries,4.97
+Western Europe,Lower respiratory infections,4.94
+Southeast Asia,Diarrheal diseases,4.84
+Oceania,Cardiovascular disease,4.37
+Western Europe,Alzheimer's & dementias,4.32
+Western Europe,Road injuries,4.29
+North America,Lower respiratory infections,4.26
+Southeast Asia,Malaria,4.15
+Southeast Asia,Alzheimer's & dementias,4.04
+Eastern Europe,Chronic respiratory,3.85
+Eastern Europe,Diabetes,3.63
+Latin America,Kidney disease,3.62
+Middle East,Kidney disease,3.55
+Latin America,Liver disease,3.47
+North America,Road injuries,3.47
+Southeast Asia,Self-harm,3.4
+Middle East,Liver disease,3.39
+Middle East,Diarrheal diseases,3.35
+North America,Alzheimer's & dementias,3.31
+Eastern Europe,Lower respiratory infections,3.3
+Southeast Asia,Tuberculosis,3.19
+India,COVID-19,3.18
+Middle East,Malaria,3.17
+Western Europe,Diarrheal diseases,3.16
+Western Europe,Kidney disease,3.15
+Southeast Asia,HIV/AIDS,3.11
+Latin America,Diarrheal diseases,3.03
+Latin America,Malaria,2.99
+Eastern Europe,Road injuries,2.9
+India,Maternal disorders,2.84
+North America,Kidney disease,2.81
+Oceania,Neurological disorders,2.8
+China,Maternal disorders,2.78
+Western Europe,Liver disease,2.77
+China,COVID-19,2.76
+Latin America,Alzheimer's & dementias,2.71
+Oceania,Cancer,2.69
+Middle East,Alzheimer's & dementias,2.56
+North America,Liver disease,2.45
+Middle East,Self-harm,2.43
+Latin America,Self-harm,2.42
+Western Europe,Malaria,2.41
+Middle East,Tuberculosis,2.36
+Latin America,Tuberculosis,2.33
+North America,Diarrheal diseases,2.32
+Africa,COVID-19,2.13
+Western Europe,Self-harm,2.11
+Eastern Europe,Kidney disease,2.11
+Western Europe,Tuberculosis,2.09
+Latin America,HIV/AIDS,2.09
+Middle East,HIV/AIDS,2.04
+Oceania,Mental disorders,2.02
+North America,Self-harm,1.9
+Eastern Europe,Liver disease,1.87
+Eastern Europe,Diarrheal diseases,1.79
+North America,Tuberculosis,1.79
+Eastern Europe,Malaria,1.72
+Western Europe,HIV/AIDS,1.69
+Eastern Europe,Alzheimer's & dementias,1.62
+Eastern Europe,Self-harm,1.55
+Oceania,Stroke,1.55
+Southeast Asia,COVID-19,1.54
+Southeast Asia,Maternal disorders,1.45
+Eastern Europe,Tuberculosis,1.44
+Oceania,Neonatal disorders,1.37
+Western Europe,COVID-19,1.37
+Middle East,COVID-19,1.1
+Eastern Europe,HIV/AIDS,1.1
+North America,COVID-19,1.1
+Middle East,Maternal disorders,1.07
+Latin America,COVID-19,1.02
+Latin America,Maternal disorders,1.01
+Oceania,Chronic respiratory,0.98
+Western Europe,Maternal disorders,0.89
+Oceania,Diabetes,0.89
+Oceania,Lower respiratory infections,0.81
+Oceania,Road injuries,0.7
+Eastern Europe,COVID-19,0.65
+Eastern Europe,Maternal disorders,0.57
+Oceania,Kidney disease,0.52
+Oceania,Diarrheal diseases,0.5
+Oceania,Liver disease,0.46
+Oceania,Malaria,0.42
+North America,Malaria,0.41
+Oceania,Alzheimer's & dementias,0.37
+Oceania,Tuberculosis,0.36
+Oceania,Self-harm,0.34
+Oceania,HIV/AIDS,0.32
+North America,HIV/AIDS,0.28
+Oceania,Maternal disorders,0.16
+Oceania,COVID-19,0.15
+North America,Maternal disorders,0.14

@@ -1,0 +1,74 @@
+"acquirer_or_investors","deal_type","total_deals","total_capital_deployed_bn","number_of_megadeals"
+AbbVie,M&A,13,181.923,4
+BMS,M&A,8,143.548,3
+Roche,M&A,14,142.177,7
+AstraZeneca,M&A,16,131.739,4
+Eli Lilly,M&A,9,125.909,3
+Sanofi,M&A,18,109.269005,3
+Amgen,M&A,12,107.03999,2
+J&J,M&A,12,79.364006,2
+Actavis,M&A,1,70.5,1
+Gilead,M&A,11,63.931004,3
+GSK,M&A,11,63.026997,3
+Merck,M&A,10,62.611996,3
+Public markets,IPO,112,61.607002,0
+Pfizer,M&A,12,52.125996,1
+Teva,M&A,1,40.5,1
+Shire,M&A,1,32.0,1
+Novartis,M&A,8,18.301,0
+Bayer,M&A,1,14.2,1
+Sofinnova Investments,VC,37,9.439,0
+Celgene,M&A,1,9.0,0
+Atlas Venture,VC,30,8.797999,0
+Third Rock Ventures,VC,41,8.535999,0
+GV (Google Ventures),VC,32,7.4969997,0
+OrbiMed,VC,33,6.748001,0
+Polaris Partners,VC,28,6.627001,0
+Flagship Pioneering,VC,27,6.46,0
+Versant Ventures,VC,30,6.301001,0
+F-Prime Capital,VC,36,5.762,0
+VC syndicate,VC,7,5.63,0
+ARCH Venture Partners,VC,25,5.5090003,0
+a16z Bio,VC,29,5.0829997,0
+Sofinnova Investments,Series_B,13,4.9820004,0
+Vertex,M&A,1,4.9,0
+Bain Capital Life Sciences,VC,21,4.8469996,0
+Flagship Pioneering,Series_B,13,4.723,0
+ARCH Venture Partners,Series_B,19,4.6840005,0
+F-Prime Capital,Series_B,18,4.557,0
+RA Capital,VC,28,4.548,0
+a16z Bio,Series_B,13,4.4389997,0
+Bain Capital Life Sciences,Series_B,20,4.389,0
+Versant Ventures,Series_B,17,4.263,0
+ARCH Venture Partners,Series_C,12,3.644,0
+Third Rock Ventures,Series_B,14,3.6230001,0
+OrbiMed,Series_B,17,3.5640004,0
+Bain Capital Life Sciences,Series_C,13,3.316,0
+RA Capital,Series_B,13,3.1340003,0
+GV (Google Ventures),Series_B,16,3.1070004,0
+Third Rock Ventures,Series_C,9,3.071,0
+Flagship Pioneering,Crossover,6,2.7649999,0
+Atlas Venture,Series_B,15,2.643,0
+Flagship Pioneering,Series_C,13,2.49,0
+Polaris Partners,Series_B,10,2.2399998,0
+ARCH Venture Partners,Crossover,8,2.173,0
+F-Prime Capital,Series_C,6,1.8410001,0
+Polaris Partners,Series_C,8,1.6340001,0
+Sofinnova Investments,Crossover,3,1.515,0
+Atlas Venture,Series_C,5,1.3019999,0
+RA Capital,Series_C,6,1.21,0
+OrbiMed,Series_C,5,1.1389999,0
+Sofinnova Investments,Series_C,9,1.137,0
+GV (Google Ventures),Series_C,4,1.031,0
+Versant Ventures,Series_C,5,1.028,0
+Atlas Venture,Crossover,6,0.87899995,0
+Third Rock Ventures,Crossover,2,0.782,0
+OrbiMed,Crossover,5,0.685,0
+Polaris Partners,Crossover,3,0.58,0
+Versant Ventures,Crossover,3,0.44799998,0
+a16z Bio,Crossover,3,0.395,0
+Bain Capital Life Sciences,Crossover,3,0.34600002,0
+a16z Bio,Series_C,2,0.34199998,0
+GV (Google Ventures),Crossover,3,0.328,0
+RA Capital,Crossover,3,0.227,0
+F-Prime Capital,Crossover,3,0.225,0
